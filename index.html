@@ -3,24 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>همگام | Hamgam — تقویم هوشمند فارسی، برنامه‌ریز و همراه زندگی</title>
-  <meta name="description" content="اپلیکیشن همگام: تقویم سه‌گانه شمسی، قمری و میلادی، اوقات شرعی و زنگ دقیق اذان، دستیار هوش مصنوعی متنی و صوتی، مدیریت وظایف، یادداشت، عمر من و افزونه کروم." />
-  <meta property="og:title" content="همگام | Hamgam AI Calendar" />
-  <meta property="og:description" content="تقویم هوشمند فارسی، برنامه‌ریز روزانه، یادداشت و همراه زندگی" />
+  <title>همگام | تقویم هوشمند فارسی، پلنر و مدیریت برنامه‌ریزی</title>
+  <meta name="description" content="همگام؛ تقویم هوشمند فارسی، پلنر و دستیار مدیریت کارها و برنامه‌ریزی روزانه، اوقات شرعی و اذان، یادداشت و بوم نقاشی، عمر من و افزونه کروم." />
+  <meta property="og:title" content="همگام | تقویم، پلنر و دستیار هوشمند مدیریت روزانه" />
+  <meta property="og:description" content="تقویم هوشمند فارسی، پلنر برنامه‌ریزی، یادداشت، اوقات شرعی و دستیار هوش مصنوعی" />
   <meta property="og:image" content="assets/icon.png" />
   <link rel="icon" type="image/png" href="assets/icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/styles.css?v=5" />
+  <link rel="stylesheet" href="assets/styles.css?v=6" />
 </head>
 <body>
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="brand">
         <img src="assets/icon.png" alt="Hamgam Logo" />
-        <span class="lang-fa">همگام</span>
-        <span class="lang-en">Hamgam</span>
+        <span class="brand-text">
+          <span class="brand-title">
+            <span class="lang-fa">همگام</span>
+            <span class="lang-en">Hamgam</span>
+          </span>
+          <span class="brand-tagline">
+            <span class="lang-fa">تقویم، پلنر و دستیار هوشمند مدیریت روزانه</span>
+            <span class="lang-en">Smart Calendar, Planner &amp; AI Assistant</span>
+          </span>
+        </span>
       </a>
 
       <nav class="nav-links">
@@ -35,6 +43,10 @@
         <a href="#download">
           <span class="lang-fa">دانلود</span>
           <span class="lang-en">Download</span>
+        </a>
+        <a href="#extension">
+          <span class="lang-fa">افزونه کروم</span>
+          <span class="lang-en">Extension</span>
         </a>
         <a href="privacy.html">
           <span class="lang-fa">حریم خصوصی</span>
@@ -72,6 +84,10 @@
             <a id="heroDownloadBtn" href="#download" class="btn-primary">
               <span class="lang-fa">⬇️ دانلود نسخه اندروید</span>
               <span class="lang-en">⬇️ Download Android APK</span>
+            </a>
+            <a href="#extension" class="btn-secondary">
+              <span class="lang-fa">🌐 افزونه مرورگر کروم</span>
+              <span class="lang-en">🌐 Chrome Extension</span>
             </a>
             <a href="#screenshots" class="btn-secondary">
               <span class="lang-fa">📱 تصاویر برنامه</span>
@@ -322,6 +338,42 @@
         </div>
 
         <div id="releasesContainer"></div>
+
+        <div id="extension" class="extension-card">
+          <div class="extension-header">
+            <div class="extension-title-wrap">
+              <div class="extension-icon">🌐</div>
+              <div>
+                <h3 style="font-size:1.12rem;font-weight:800;margin-bottom:3px;">
+                  <span class="lang-fa">افزونه مرورگر کروم همگام (آفلاین و هماهنگ با گوشی)</span>
+                  <span class="lang-en">Hamgam Chrome Extension (Offline &amp; Local Wi-Fi Sync)</span>
+                </h3>
+                <p style="font-size:0.9rem;color:var(--text-muted);">
+                  <span class="lang-fa">تقویم خورشیدی، اوقات شرعی، کارهای روزانه و یادداشت‌ها در زبانه جدید مرورگر Chrome و Edge با همگام‌سازی مستقیم وای‌فای با گوشی.</span>
+                  <span class="lang-en">Persian calendar, prayer times, tasks, and notes in your browser New Tab with direct local Wi-Fi sync to your phone.</span>
+                </p>
+              </div>
+            </div>
+
+            <a class="btn-primary" href="assets/downloads/hamgam-chrome-extension.zip" download="hamgam-chrome-extension.zip">
+              <span class="lang-fa">⬇️ دانلود افزونه کروم (ZIP)</span>
+              <span class="lang-en">⬇️ Download Chrome Extension (ZIP)</span>
+            </a>
+          </div>
+
+          <div class="extension-steps">
+            <strong style="color:var(--text);">
+              <span class="lang-fa">راهنمای سریع نصب در مرورگر Chrome / Edge:</span>
+              <span class="lang-en">Quick Install Guide (Chrome / Edge):</span>
+            </strong>
+            <span class="lang-fa">۱. فایل ZIP را از حالت فشرده خارج کنید (Extract).</span>
+            <span class="lang-fa">۲. در مرورگر وارد آدرس <code>chrome://extensions</code> شوید و گزینه <strong>Developer mode</strong> را فعال کنید.</span>
+            <span class="lang-fa">۳. دکمه <strong>Load unpacked</strong> را بزنید و پوشه استخراج‌شده <code>hamgam-chrome-extension</code> را انتخاب کنید.</span>
+            <span class="lang-en">1. Extract the downloaded ZIP archive to a folder.</span>
+            <span class="lang-en">2. Open <code>chrome://extensions</code> in your browser and enable <strong>Developer mode</strong>.</span>
+            <span class="lang-en">3. Click <strong>Load unpacked</strong> and select the extracted <code>hamgam-chrome-extension</code> folder.</span>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -381,6 +433,6 @@
     </div>
   </footer>
 
-  <script src="assets/app.js?v=5"></script>
+  <script src="assets/app.js?v=6"></script>
 </body>
 </html>
