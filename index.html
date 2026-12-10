@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/styles.css?v=4" />
+  <link rel="stylesheet" href="assets/styles.css?v=5" />
 </head>
 <body>
   <header class="navbar">
@@ -27,10 +27,6 @@
         <a href="#features">
           <span class="lang-fa">امکانات</span>
           <span class="lang-en">Features</span>
-        </a>
-        <a href="#video">
-          <span class="lang-fa">ویدیو معرفی</span>
-          <span class="lang-en">Promo Video</span>
         </a>
         <a href="#screenshots">
           <span class="lang-fa">تصاویر برنامه</span>
@@ -77,10 +73,6 @@
               <span class="lang-fa">⬇️ دانلود نسخه اندروید</span>
               <span class="lang-en">⬇️ Download Android APK</span>
             </a>
-            <a href="#video" class="btn-secondary">
-              <span class="lang-fa">🎬 تماشای ویدیو معرفی</span>
-              <span class="lang-en">🎬 Watch Promo</span>
-            </a>
             <a href="#screenshots" class="btn-secondary">
               <span class="lang-fa">📱 تصاویر برنامه</span>
               <span class="lang-en">📱 Screenshots</span>
@@ -111,8 +103,16 @@
         </div>
 
         <div class="hero-visual">
-          <div class="phone-showcase" data-zoom-src="assets/screenshots/screen-1.png" data-zoom-alt="تقویم همگام">
-            <img src="assets/screenshots/screen-1.png" alt="پیش‌نمایش اپلیکیشن همگام" />
+          <div class="video-frame">
+            <video controls playsinline preload="metadata" poster="assets/screenshots/screen-1.png">
+              <source src="assets/video/hamgam-promo.mp4" type="video/mp4" />
+              <span class="lang-fa">مرورگر شما از پخش ویدیو پشتیبانی نمی‌کند.</span>
+              <span class="lang-en">Your browser does not support video playback.</span>
+            </video>
+          </div>
+          <div class="video-caption">
+            <span class="lang-fa">🎬 آشنایی سریع با همگام در ۴۵ ثانیه</span>
+            <span class="lang-en">🎬 Watch Hamgam 45s Promo Video</span>
           </div>
         </div>
       </div>
@@ -231,45 +231,6 @@
               <span class="lang-en">Export and restore offline ZIP/JSON backups anytime; all notes, events, and preferences stay on your device by default.</span>
             </p>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="video" class="section">
-      <div class="container">
-        <div class="video-showcase-card">
-          <div class="video-info">
-            <span class="section-tag">
-              <span class="lang-fa">ویدیو معرفی</span>
-              <span class="lang-en">Promo Video</span>
-            </span>
-            <h2>
-              <span class="lang-fa">آشنایی سریع با همگام در ۴۵ ثانیه</span>
-              <span class="lang-en">Discover Hamgam in 45 Seconds</span>
-            </h2>
-            <p>
-              <span class="lang-fa">در این ویدیو با مهم‌ترین قابلیت‌های تقویم سه‌گانه، دستیار هوشمند صوتی و متنی، اوقات شرعی، یادداشت‌ها، شبکه زندگی و همگام‌سازی کروم آشنا شوید.</span>
-              <span class="lang-en">Watch a quick walkthrough of Hamgam's triple calendar, voice-ready AI assistant, prayer times, rich notes, Life Grid, and Chrome sync extension.</span>
-            </p>
-            <div class="hero-cta" style="margin-bottom:0;">
-              <a href="#download" class="btn-primary">
-                <span class="lang-fa">⬇️ دریافت اپلیکیشن</span>
-                <span class="lang-en">⬇️ Get the App</span>
-              </a>
-              <a href="#screenshots" class="btn-secondary">
-                <span class="lang-fa">🖼️ مشاهده اسکرین‌شات‌ها</span>
-                <span class="lang-en">🖼️ View Screenshots</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="video-frame">
-            <video controls playsinline preload="metadata" poster="assets/screenshots/screen-1.png">
-              <source src="assets/video/hamgam-promo.mp4" type="video/mp4" />
-              <span class="lang-fa">مرورگر شما از پخش ویدیو پشتیبانی نمی‌کند.</span>
-              <span class="lang-en">Your browser does not support video playback.</span>
-            </video>
-          </div>
         </div>
       </div>
     </section>
@@ -420,6 +381,6 @@
     </div>
   </footer>
 
-  <script src="assets/app.js?v=4"></script>
+  <script src="assets/app.js?v=5"></script>
 </body>
 </html>
