@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-lang="fa" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>همگام | Hamgam — تقویم هوشمند فارسی، برنامه‌ریز و همراه زندگی</title>
+  <meta name="description" content="اپلیکیشن همگام: تقویم سه‌گانه شمسی، قمری و میلادی، اوقات شرعی و زنگ دقیق اذان، دستیار هوش مصنوعی متنی و صوتی، مدیریت وظایف، یادداشت، عمر من و افزونه کروم." />
+  <meta property="og:title" content="همگام | Hamgam AI Calendar" />
+  <meta property="og:description" content="تقویم هوشمند فارسی، برنامه‌ریز روزانه، یادداشت و همراه زندگی" />
+  <meta property="og:image" content="assets/icon.png" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/icon.png" alt="Hamgam Logo" />
+        <span class="lang-fa">همگام</span>
+        <span class="lang-en">Hamgam</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#features">
+          <span class="lang-fa">امکانات</span>
+          <span class="lang-en">Features</span>
+        </a>
+        <a href="#screenshots">
+          <span class="lang-fa">تصاویر برنامه</span>
+          <span class="lang-en">Screenshots</span>
+        </a>
+        <a href="privacy.html">
+          <span class="lang-fa">حریم خصوصی</span>
+          <span class="lang-en">Privacy Policy</span>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="chip-btn" type="button">English</button>
+        <button id="themeToggle" class="chip-btn" type="button" aria-label="تغییر تم">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">
+            <span class="lang-fa">✨ تقویم هوشمند فارسی و همراه روزانه</span>
+            <span class="lang-en">✨ Smart Persian Calendar &amp; Daily Companion</span>
+          </span>
+
+          <h1>
+            <span class="lang-fa">برنامه‌ریزی دقیق‌تر برای هر روز با <span style="color: var(--primary);">همگام</span></span>
+            <span class="lang-en">Plan Every Day Smarter with <span style="color: var(--primary);">Hamgam</span></span>
+          </h1>
+
+          <p class="lead">
+            <span class="lang-fa">همگام، تقویم سه‌گانه (شمسی، قمری و میلادی)، مدیریت وظایف، یادداشت‌های حرفه‌ای با بوم نقاشی، اوقات شرعی و زنگ دقیق اذان، شبکه زندگی (عمر من)، افزونه مرورگر کروم و دستیار هوشمند متنی و صوتی را یکجا و با تمرکز بر حریم خصوصی در اختیار شما می‌گذارد.</span>
+            <span class="lang-en">Hamgam brings together synchronized Persian (Jalali), Hijri, and Gregorian calendars, task management, rich notes with a drawing canvas, prayer times &amp; alarms, Life Grid, an offline Chrome extension, and a voice-ready AI assistant in one fast, privacy-first Android app.</span>
+          </p>
+
+          <div class="hero-cta">
+            <a href="#screenshots" class="btn-primary">
+              <span class="lang-fa">📱 مشاهده محیط برنامه</span>
+              <span class="lang-en">📱 View App Showcase</span>
+            </a>
+            <a href="privacy.html" class="btn-secondary">
+              <span class="lang-fa">🔒 سیاست حریم خصوصی</span>
+              <span class="lang-en">🔒 Privacy Policy</span>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-pill">
+              <span>🤖</span>
+              <span class="lang-fa"><strong>اندروید ۶+</strong> (Material 3)</span>
+              <span class="lang-en"><strong>Android 6+</strong> (Material 3)</span>
+            </div>
+            <div class="stat-pill">
+              <span>🔐</span>
+              <span class="lang-fa"><strong>ذخیره محلی</strong> روی دستگاه</span>
+              <span class="lang-en"><strong>Local-First</strong> Storage</span>
+            </div>
+            <div class="stat-pill">
+              <span>🕌</span>
+              <span class="lang-fa"><strong>اوقات شرعی</strong> شهرهای ایران</span>
+              <span class="lang-en"><strong>Prayer Times</strong> &amp; Alarms</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="phone-showcase" data-zoom-src="assets/screenshots/screen-1.png" data-zoom-alt="تقویم همگام">
+            <img src="assets/screenshots/screen-1.png" alt="پیش‌نمایش اپلیکیشن همگام" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">
+            <span class="lang-fa">امکانات کلیدی</span>
+            <span class="lang-en">Core Features</span>
+          </span>
+          <h2>
+            <span class="lang-fa">همه‌چیز برای نظم روزانه در یک اپلیکیشن</span>
+            <span class="lang-en">Everything You Need to Organize Your Days</span>
+          </h2>
+          <p>
+            <span class="lang-fa">طراحی شده با رابط کاربری گرم و خوانا در دو تم روشن و تاریک و پشتیبانی کامل از فارسی (RTL) و انگلیسی (LTR).</span>
+            <span class="lang-en">Crafted with warm, readable Light and Dark themes and full bilingual RTL/LTR support.</span>
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">📅</div>
+            <h3>
+              <span class="lang-fa">سه تقویم هم‌زمان و نمای دفترچه‌ای</span>
+              <span class="lang-en">Triple Calendar &amp; Notebook View</span>
+            </h3>
+            <p>
+              <span class="lang-fa">نمایش هم‌زمان تاریخ شمسی، قمری و میلادی، نمای ماهانه، سال در یک نگاه، نوار اعلان دائمی و تقویم جیبی هفتگی با افکت واقعی ورق‌زدن.</span>
+              <span class="lang-en">Synchronized Jalali, Hijri, and Gregorian dates with monthly grids, year-at-a-glance, persistent status notification, and a weekly notebook view with realistic page-curl gestures.</span>
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🕌</div>
+            <h3>
+              <span class="lang-fa">اوقات شرعی و زنگ دقیق اذان</span>
+              <span class="lang-en">Prayer Times &amp; Exact Alarms</span>
+            </h3>
+            <p>
+              <span class="lang-fa">محاسبه دقیق اوقات شرعی شهرهای ایران، شمارش معکوس تا اذان بعدی و تنظیم یادآور تمام‌صفحه یا نوتیفیکیشن ساده برای اذان صبح، ظهر و مغرب.</span>
+              <span class="lang-en">Accurate daily prayer calculations, countdown to the next prayer, and customizable full-screen alarms or notifications for Fajr, Dhuhr, and Maghrib.</span>
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🤖</div>
+            <h3>
+              <span class="lang-fa">دستیار هوشمند (متنی و صوتی)</span>
+              <span class="lang-en">AI Assistant (Text &amp; Voice)</span>
+            </h3>
+            <p>
+              <span class="lang-fa">ثبت سریع رویدادها و کارهای روزانه با گفت‌وگوی طبیعی یا فرمان صوتی؛ کافی است زمان و عنوان برنامه را بگویید تا ثبت شود.</span>
+              <span class="lang-en">Create calendar events and tasks effortlessly through natural-language chat or voice commands.</span>
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">✅</div>
+            <h3>
+              <span class="lang-fa">مدیریت وظایف و اولویت‌ها</span>
+              <span class="lang-en">Smart Task Management</span>
+            </h3>
+            <p>
+              <span class="lang-fa">ثبت کارهای روزانه و هفتگی با اولویت‌بندی (کم تا فوری)، دسته‌بندی موضوعی، یادآور، نوار پیشرفت و فیلترهای سریع.</span>
+              <span class="lang-en">Track daily and weekly tasks with priority levels, categories, reminders, progress bars, and quick filters.</span>
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📝</div>
+            <h3>
+              <span class="lang-fa">یادداشت‌های رنگارنگ و بوم نقاشی</span>
+              <span class="lang-en">Rich Notes &amp; Drawing Canvas</span>
+            </h3>
+            <p>
+              <span class="lang-fa">ویرایشگر تمام‌صفحه با رنگ‌بندی متنوع، برچسب `#هشتگ`، چک‌لیست، سنجاق یادداشت، پیوست تصویر و تخته سیاه / بوم نقاشی داخلی.</span>
+              <span class="lang-en">Full-screen editor with color themes, `#tags`, checklists, pinned notes, image attachments, and a built-in whiteboard canvas.</span>
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">⏳</div>
+            <h3>
+              <span class="lang-fa">عمر من (Life Grid)</span>
+              <span class="lang-en">Life Grid ("My Life")</span>
+            </h3>
+            <p>
+              <span class="lang-fa">نمایش مسیر زندگی در شبکه دهه‌ها و ۱۲ ماه سال، محاسبه سن و درصد طی‌شده همراه با امکان ثبت تأمل و خاطره برای هر ماه یا سال.</span>
+              <span class="lang-en">Visualize your life across decades and months, track elapsed time and milestones, and record personal reflections for any month or year.</span>
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🌐</div>
+            <h3>
+              <span class="lang-fa">افزونه مرورگر کروم و همگام‌سازی محلی</span>
+              <span class="lang-en">Chrome Extension &amp; Local Sync</span>
+            </h3>
+            <p>
+              <span class="lang-fa">همگام‌سازی مستقیم داده‌های گوشی روی شبکه وای‌فای محلی برای مشاهده تقویم، اوقات شرعی و برنامه‌ها به‌صورت آفلاین در مرورگر کامپیوتر.</span>
+              <span class="lang-en">Sync directly over local Wi-Fi to access your calendar, prayer times, and schedule offline from your desktop browser.</span>
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">💾</div>
+            <h3>
+              <span class="lang-fa">پشتیبان‌گیری آفلاین و امنیت داده</span>
+              <span class="lang-en">Offline Backup &amp; Data Control</span>
+            </h3>
+            <p>
+              <span class="lang-fa">تهیه و بازیابی فایل پشتیبان (ZIP/JSON) با کنترل کامل کاربر؛ تمام یادداشت‌ها و برنامه‌ها به‌صورت پیش‌فرض روی گوشی شما می‌مانند.</span>
+              <span class="lang-en">Export and restore offline ZIP/JSON backups anytime; all notes, events, and preferences stay on your device by default.</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">
+            <span class="lang-fa">گالری تصاویر</span>
+            <span class="lang-en">Screenshots</span>
+          </span>
+          <h2>
+            <span class="lang-fa">نگاهی به بخش‌های مختلف همگام</span>
+            <span class="lang-en">Inside Hamgam Calendar</span>
+          </h2>
+          <p>
+            <span class="lang-fa">برای بزرگنمایی هر تصویر روی آن کلیک کنید.</span>
+            <span class="lang-en">Click any screenshot to enlarge.</span>
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="shot-card" data-zoom-src="assets/screenshots/screen-1.png" data-zoom-alt="تقویم جامع و اوقات شرعی">
+            <img src="assets/screenshots/screen-1.png" alt="تقویم جامع و اوقات شرعی" loading="lazy" />
+            <figcaption class="shot-caption">
+              <span class="lang-fa">تقویم سه‌گانه و اوقات شرعی</span>
+              <span class="lang-en">Triple Calendar &amp; Prayer Times</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-zoom-src="assets/screenshots/screen-2.png" data-zoom-alt="تقویم هفتگی دفترچه‌ای">
+            <img src="assets/screenshots/screen-2.png" alt="تقویم هفتگی دفترچه‌ای" loading="lazy" />
+            <figcaption class="shot-caption">
+              <span class="lang-fa">نمای هفتگی ورق‌زدنی</span>
+              <span class="lang-en">Weekly Notebook View</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-zoom-src="assets/screenshots/screen-3.png" data-zoom-alt="دستیار هوشمند">
+            <img src="assets/screenshots/screen-3.png" alt="دستیار هوشمند" loading="lazy" />
+            <figcaption class="shot-caption">
+              <span class="lang-fa">دستیار هوشمند و فرمان صوتی</span>
+              <span class="lang-en">AI Chat &amp; Voice Assistant</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-zoom-src="assets/screenshots/screen-4.png" data-zoom-alt="یادداشت‌ها و بوم نقاشی">
+            <img src="assets/screenshots/screen-4.png" alt="یادداشت‌ها و بوم نقاشی" loading="lazy" />
+            <figcaption class="shot-caption">
+              <span class="lang-fa">یادداشت‌ها و بوم نقاشی</span>
+              <span class="lang-en">Notes &amp; Whiteboard</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-zoom-src="assets/screenshots/screen-5.png" data-zoom-alt="شبکه زندگی عمر من">
+            <img src="assets/screenshots/screen-5.png" alt="شبکه زندگی عمر من" loading="lazy" />
+            <figcaption class="shot-caption">
+              <span class="lang-fa">عمر من (Life Grid)</span>
+              <span class="lang-en">Life Grid</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-zoom-src="assets/screenshots/screen-6.png" data-zoom-alt="مدیریت وظایف">
+            <img src="assets/screenshots/screen-6.png" alt="مدیریت وظایف" loading="lazy" />
+            <figcaption class="shot-caption">
+              <span class="lang-fa">مدیریت وظایف و اولویت‌ها</span>
+              <span class="lang-en">Task Manager</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="privacy-banner">
+          <div>
+            <h3>
+              <span class="lang-fa">🔒 حریم خصوصی شما اولویت همگام است</span>
+              <span class="lang-en">🔒 Your Privacy Comes First</span>
+            </h3>
+            <p>
+              <span class="lang-fa">تمام یادداشت‌ها، کارها، رویدادها و تنظیمات اوقات شرعی شما به‌صورت پیش‌فرض روی حافظه خود دستگاه ذخیره می‌شوند و هیچ داده شخصی فروخته یا پنهانی ارسال نمی‌شود.</span>
+              <span class="lang-en">All your notes, tasks, events, and prayer preferences stay locally on your device by default, with zero hidden tracking or data selling.</span>
+            </p>
+          </div>
+          <a href="privacy.html" class="btn-primary">
+            <span class="lang-fa">مطالعه سیاست حریم خصوصی</span>
+            <span class="lang-en">Read Privacy Policy</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-inner">
+      <button id="lightboxClose" class="lightbox-close" type="button" aria-label="بستن">×</button>
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="lang-fa">© ۱۴۰۵ اپلیکیشن تقویم و دستیار هوشمند همگام</span>
+        <span class="lang-en">© 2026 Hamgam AI Calendar</span>
+      </div>
+      <div class="footer-links">
+        <a href="#features">
+          <span class="lang-fa">امکانات</span>
+          <span class="lang-en">Features</span>
+        </a>
+        <a href="#screenshots">
+          <span class="lang-fa">تصاویر</span>
+          <span class="lang-en">Screenshots</span>
+        </a>
+        <a href="privacy.html">
+          <span class="lang-fa">حریم خصوصی</span>
+          <span class="lang-en">Privacy Policy</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
