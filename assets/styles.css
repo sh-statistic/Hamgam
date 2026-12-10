@@ -664,9 +664,9 @@ html[data-lang="en"] .lang-fa {
   padding: clamp(22px, 4vw, 38px);
   box-shadow: var(--shadow-sm);
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: minmax(0, 1fr) 310px;
   align-items: center;
-  gap: 32px;
+  gap: 36px;
 }
 
 .video-info h2 {
@@ -683,7 +683,8 @@ html[data-lang="en"] .lang-fa {
 }
 
 .video-frame {
-  width: min(310px, 100%);
+  width: 100%;
+  max-width: 310px;
   margin-inline: auto;
   background: #0f172a;
   border: 1px solid var(--border);
