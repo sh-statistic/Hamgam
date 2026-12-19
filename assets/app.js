@@ -14,6 +14,16 @@
     if (persist !== false) {
       localStorage.setItem("hamgam_lang", safeLang);
     }
+    const isPrivacyPage = window.location.pathname.toLowerCase().indexOf("privacy") !== -1;
+    if (isPrivacyPage) {
+      document.title = safeLang === "en"
+        ? "Privacy Policy | Hamgam Calendar"
+        : "سیاست حریم خصوصی | همگام";
+    } else {
+      document.title = safeLang === "en"
+        ? "Hamgam | Smart Calendar, Planning & Time Management"
+        : "همگام | تقویم هوشمند، برنامه‌ریزی و مدیریت زمان";
+    }
     const langBtn = document.getElementById("langToggle");
     if (langBtn) {
       langBtn.textContent = safeLang === "fa" ? "English" : "فارسی";
