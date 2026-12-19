@@ -68,6 +68,9 @@
     if (window.__hamgamRenderReleases) {
       window.__hamgamRenderReleases();
     }
+    if (window.__hamgamRenderVisits) {
+      window.__hamgamRenderVisits();
+    }
   }
 
   function applyTheme(theme) {
@@ -279,5 +282,42 @@
         loadError = true;
         renderReleases();
       });
+  }
+
+  // Simple privacy-friendly visit counter (counts once per browser session)
+  const visitEl = document.getElementById("visitCounter");
+  if (visitEl) {
+    let visitCount = null;
+
+    function renderVisits() {
+      if (visitCount === null) return;
+      const isFa = (html.getAttribute("data-lang") || "fa") === "fa";
+      const formatted = Number(visitCount).toLocaleString(isFa ? "fa-IR" : "en-US");
+      visitEl.textContent = isFa ? "👁️ " + formatted + " بازدید" : "👁️ " + formatted + " views";
+      visitEl.hidden = false;
+    }
+
+    window.__hamgamRenderVisits = renderVisits;
+
+    const alreadyCounted = sessionStorage.getItem("hamgam_visit_counted") === "1";
+    const endpoint = alreadyCounted
+      ? "https://abacus.jasoncameron.dev/get/sh-statistic.github.io/hamgam"
+      : "https://abacus.jasoncameron.dev/hit/sh-statistic.github.io/hamgam";
+
+    fetch(endpoint)
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        if (data && typeof data.value === "number") {
+          visitCount = data.value;
+          if (!alreadyCounted) {
+            sessionStorage.setItem("hamgam_visit_counted", "1");
+          }
+          renderVisits();
+        }
+      })
+      .catch(function () {});
   }
 })();

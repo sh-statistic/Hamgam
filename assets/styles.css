@@ -913,3 +913,27 @@ html[data-lang="en"] .bazaar-badge-sub {
   font-size: 0.9rem;
   color: var(--text-muted);
 }
+
+.footer-brand-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.visit-counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.visit-counter[hidden] {
+  display: none;
+}
