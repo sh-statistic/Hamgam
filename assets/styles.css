@@ -831,3 +831,82 @@ html[data-lang="en"] .lang-fa {
     display: none;
   }
 }
+
+/* CafeBazaar Official Store Badge */
+.bazaar-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #0b0f17;
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.22);
+  border-radius: 14px;
+  padding: 7px 16px;
+  min-height: 48px;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.16);
+  transition: transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.bazaar-badge:hover {
+  transform: translateY(-2px);
+  border-color: #50bc25;
+  box-shadow: 0 12px 26px rgba(80, 188, 37, 0.25);
+}
+
+.bazaar-badge-icon {
+  width: 26px;
+  height: 28px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.bazaar-badge-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.18;
+  text-align: start;
+}
+
+.bazaar-badge-sub {
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: #cbd5e1;
+}
+
+html[data-lang="en"] .bazaar-badge-sub {
+  font-size: 0.62rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.bazaar-badge-title {
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.store-badges-banner {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px 24px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.store-badges-info h3 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.store-badges-info p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
