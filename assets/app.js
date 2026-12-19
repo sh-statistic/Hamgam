@@ -1,14 +1,19 @@
 (function () {
   const html = document.documentElement;
-  const savedLang = localStorage.getItem("hamgam_lang") || "fa";
+  const storedLang = localStorage.getItem("hamgam_lang");
+  const browserLang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+  const detectedLang = /^fa\b/i.test(browserLang) ? "fa" : "en";
+  const initialLang = storedLang === "fa" || storedLang === "en" ? storedLang : detectedLang;
   const savedTheme = localStorage.getItem("hamgam_theme") || "light";
 
-  function applyLang(lang) {
+  function applyLang(lang, persist) {
     const safeLang = lang === "en" ? "en" : "fa";
     html.setAttribute("data-lang", safeLang);
     html.setAttribute("lang", safeLang);
     html.setAttribute("dir", safeLang === "fa" ? "rtl" : "ltr");
-    localStorage.setItem("hamgam_lang", safeLang);
+    if (persist !== false) {
+      localStorage.setItem("hamgam_lang", safeLang);
+    }
     const langBtn = document.getElementById("langToggle");
     if (langBtn) {
       langBtn.textContent = safeLang === "fa" ? "English" : "فارسی";
@@ -65,14 +70,14 @@
     }
   }
 
-  applyLang(savedLang);
+  applyLang(initialLang, false);
   applyTheme(savedTheme);
 
   const langBtn = document.getElementById("langToggle");
   if (langBtn) {
     langBtn.addEventListener("click", function () {
       const current = html.getAttribute("data-lang") || "fa";
-      applyLang(current === "fa" ? "en" : "fa");
+      applyLang(current === "fa" ? "en" : "fa", true);
     });
   }
 
