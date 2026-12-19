@@ -16,6 +16,8 @@
     const promoVideo = document.getElementById("promoVideo");
     if (promoVideo) {
       const targetSrc = safeLang === "en" ? "assets/video/hamgam-promo-en.mp4" : "assets/video/hamgam-promo.mp4";
+      const targetPoster = safeLang === "en" ? "assets/screenshots/screen-1-en.png" : "assets/screenshots/screen-1.png";
+      promoVideo.setAttribute("poster", targetPoster);
       const sourceEl = promoVideo.querySelector("source");
       const currentAttr = sourceEl ? sourceEl.getAttribute("src") : promoVideo.getAttribute("src");
       if (currentAttr !== targetSrc) {
@@ -31,6 +33,23 @@
         }
       }
     }
+    document.querySelectorAll(".shot-card").forEach(function (card) {
+      const img = card.querySelector("img");
+      const zoomSrc = card.getAttribute("data-zoom-src");
+      if (zoomSrc) {
+        const baseZoom = zoomSrc.replace(/-en\.png$/i, ".png");
+        const nextZoom = safeLang === "en" ? baseZoom.replace(/\.png$/i, "-en.png") : baseZoom;
+        card.setAttribute("data-zoom-src", nextZoom);
+      }
+      if (img) {
+        const imgSrc = img.getAttribute("src") || "";
+        const baseImg = imgSrc.replace(/-en\.png$/i, ".png");
+        const nextImg = safeLang === "en" ? baseImg.replace(/\.png$/i, "-en.png") : baseImg;
+        if (imgSrc !== nextImg) {
+          img.setAttribute("src", nextImg);
+        }
+      }
+    });
     if (window.__hamgamRenderReleases) {
       window.__hamgamRenderReleases();
     }
