@@ -13,6 +13,24 @@
     if (langBtn) {
       langBtn.textContent = safeLang === "fa" ? "English" : "فارسی";
     }
+    const promoVideo = document.getElementById("promoVideo");
+    if (promoVideo) {
+      const targetSrc = safeLang === "en" ? "assets/video/hamgam-promo-en.mp4" : "assets/video/hamgam-promo.mp4";
+      const sourceEl = promoVideo.querySelector("source");
+      const currentAttr = sourceEl ? sourceEl.getAttribute("src") : promoVideo.getAttribute("src");
+      if (currentAttr !== targetSrc) {
+        const wasPlaying = !promoVideo.paused && !promoVideo.ended;
+        if (sourceEl) {
+          sourceEl.setAttribute("src", targetSrc);
+        } else {
+          promoVideo.setAttribute("src", targetSrc);
+        }
+        promoVideo.load();
+        if (wasPlaying) {
+          promoVideo.play().catch(function () {});
+        }
+      }
+    }
     if (window.__hamgamRenderReleases) {
       window.__hamgamRenderReleases();
     }
