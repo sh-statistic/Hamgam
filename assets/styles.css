@@ -399,12 +399,15 @@ html[data-lang="en"] .lang-fa {
 
 /* Gallery */
 .gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 18px;
 }
 
 .shot-card {
+  flex: 1 1 220px;
+  max-width: 270px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 20px;
