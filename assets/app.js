@@ -148,7 +148,8 @@
       });
       if (apks.length === 0) return null;
       return apks.find(function (a) {
-        return !a.name.toLowerCase().includes("bazaar");
+        var lower = a.name.toLowerCase();
+        return !lower.includes("bazaar") && !lower.includes("myket");
       }) || apks[0];
     }
 
